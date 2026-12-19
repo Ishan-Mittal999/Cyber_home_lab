@@ -117,10 +117,6 @@ active-directory-home-lab/
 ├── scripts/
 │   ├── create-ad-users.ps1            # Optional PowerShell OU & user setup
 │   └── install-atomic-red-team.ps1    # Atomic Red Team installation script
-├── diagrams/
-│   └── README.md                      # Where to export draw.io topology image
-└── screenshots/
-    └── README.md                      # Checklist of proof-of-work screenshots
 ```
 
 ---
@@ -173,7 +169,6 @@ All offensive techniques and attack simulations documented in this repository we
 
 ## Credits & References
 
-- Guided by the **Active Directory Project (Home Lab)** 5-part series by **[MyDFIR](https://www.youtube.com/@MyDFIR)**
 - **Sysmon Modular Config:** [olafhartong/sysmon-modular](https://github.com/olafhartong/sysmon-modular)
 - **Atomic Red Team:** [redcanaryco/invoke-atomicredteam](https://github.com/redcanaryco/invoke-atomicredteam)
 - **MITRE ATT&CK Framework:** [attack.mitre.org](https://attack.mitre.org/)
