@@ -1,1 +1,33 @@
 
+# Virtual Machine files & disk images
+*.iso
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vbox
+*.vbox-prev
+*.nvram
+
+# Large wordlists & installers
+rockyou.txt
+rockyou.txt.gz
+*.deb
+*.msi
+*.exe
+*.7z
+*.zip
+
+# Secrets & local configs
+.env
+*.pem
+*.key
+passwords.txt
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
